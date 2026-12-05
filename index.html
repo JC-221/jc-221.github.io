@@ -6,14 +6,14 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>My Portfolio | Home</title>
+    <title>Home | My Portfolio</title>
 
     <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
 
-    <!-- HEADER AND NAVIGATION -->
+    <!-- Navigation Menu -->
     <header>
         <nav class="navbar">
 
@@ -21,174 +21,124 @@
 
             <ul>
                 <li><a href="index.html">Home</a></li>
+
                 <li><a href="about.html">About</a></li>
-                <li><a href="assignments/week01-git.html">Assignments</a></li>
-                <li><a href="public-speaking.html">Public Speaking</a></li>
+
+                <li><a href="assignments/week01-git.html">
+                    Git and GitHub</a></li>
+
+                <li><a href="assignments/week01-editor.html">
+                    Code Editor</a></li>
+
+                <li><a href="assignments/week02-website.html">
+                    Building This Website</a></li>
+
+                <li><a href="public-speaking.html">
+                    Public Speaking</a></li>
             </ul>
 
         </nav>
     </header>
 
 
-    <!-- MAIN CONTENT -->
+    <!-- Main Home Section -->
     <main>
 
-        <!-- WELCOME SECTION -->
         <section class="hero">
 
-            <div class="hero-content">
+            <img
+                src="images/profile.jpg"
+                alt="Photograph of the portfolio owner"
+                class="profile-photo"
+            >
 
-                <h1>Welcome to My Portfolio</h1>
+            <h1>Hello, I'm YOUR NAME</h1>
 
+            <p>
+                Welcome to my personal portfolio. I am a student
+                interested in technology, Robotics, IoT, innovation and software
+                development. This website documents my learning
+                journey, academic activities, projects and experiences
+                throughout the programme.
+            </p>
+
+            <a href="about.html" class="btn">
+                Learn More About Me
+            </a>
+
+        </section>
+
+
+        <!-- Links to All Portfolio Pages -->
+        <section class="sections">
+
+            <div class="card">
+                <h2>About Me</h2>
                 <p>
-                    Welcome to my personal portfolio website.
-                    This is where I share my learning journey,
-                    academic assignments, projects, skills and experiences.
+                    Discover my background, education, skills,
+                    interests and goals.
                 </p>
-
-                <a href="about.html" class="btn">
-                    Learn More About Me
-                </a>
-
+                <a href="about.html">Visit About Page</a>
             </div>
 
-        </section>
 
-
-        <!-- ABOUT SECTION -->
-        <section class="intro">
-
-            <h2>About Me</h2>
-
-            <p>
-                I am a student passionate about technology, Robotics, IoT,
-                innovation and software development.
-                I enjoy learning new skills, solving problems
-                and exploring how technology can improve our world.
-            </p>
-
-            <a href="about.html">Discover More</a>
-
-        </section>
-
-
-        <!-- MY PROJECTS SECTION -->
-        <section class="projects">
-
-            <h2>My Projects</h2>
-
-            <p>
-                I use practical projects to develop my technical
-                knowledge, creativity and problem-solving abilities.
-            </p>
-
-            <div class="sections">
-
-                <div class="card">
-
-                    <h3>Software Development</h3>
-
-                    <p>
-                        Exploring programming and developing
-                        software solutions through practical learning.
-                    </p>
-
-                </div>
-
-
-                <div class="card">
-
-                    <h3>Technology and Innovation</h3>
-
-                    <p>
-                        Learning about technology and developing
-                        innovative ideas to solve real-world problems.
-                    </p>
-
-                </div>
-
-
-                <div class="card">
-
-                    <h3>Academic Projects</h3>
-
-                    <p>
-                        Applying knowledge gained from my studies
-                        through assignments and practical activities.
-                    </p>
-
-                </div>
-
+            <div class="card">
+                <h2>Git and GitHub</h2>
+                <p>
+                    Learn how I installed Git, configured SSH
+                    and managed my GitHub repository.
+                </p>
+                <a href="assignments/week01-git.html">
+                    View Documentation
+                </a>
             </div>
 
-        </section>
 
-
-        <!-- ASSIGNMENTS SECTION -->
-        <section class="assignments">
-
-            <h2>My Assignments</h2>
-
-            <p>
-                This section presents my IH-IE assignments,
-                practical activities and documentation of my learning.
-            </p>
-
-            <a href="assignments/week01-git.html" class="btn">
-                Explore Assignments
-            </a>
-
-        </section>
-
-
-        <!-- PUBLIC SPEAKING SECTION -->
-        <section class="speaking">
-
-            <h2>Public Speaking</h2>
-
-            <p>
-                Public speaking experienced from Toastmasters helps me improve my communication,
-                confidence and presentation skills.
-                Here I document my Toastmasters sessions and experiences.
-            </p>
-
-            <a href="public-speaking.html" class="btn">
-                View My Experiences
-            </a>
-
-        </section>
-
-
-        <!-- CONTACT SECTION -->
-        <section class="contact">
-
-            <h2>Contact Me</h2>
-
-            <p>
-                Thank you for visiting my portfolio.
-                You can contact me through: 
-            </p>
-
-            <p>
-                Email:
-                <a href="mailto:mugishaclaudius6@gmail.com">
-                    mugishaclaudius6@gmail.com
+            <div class="card">
+                <h2>Code Editor</h2>
+                <p>
+                    Explore how I installed and configured
+                    Visual Studio Code.
+                </p>
+                <a href="assignments/week01-editor.html">
+                    View Documentation
                 </a>
-            </p>
+            </div>
+
+
+            <div class="card">
+                <h2>Building This Website</h2>
+                <p>
+                    Follow the steps I used to develop
+                    and publish this portfolio.
+                </p>
+                <a href="assignments/week02-website.html">
+                    View Documentation
+                </a>
+            </div>
+
+
+            <div class="card">
+                <h2>Public Speaking</h2>
+                <p>
+                    Read about my Toastmasters sessions,
+                    activities and personal development.
+                </p>
+                <a href="public-speaking.html">
+                    View Public Speaking
+                </a>
+            </div>
 
         </section>
 
     </main>
 
 
-    <!-- FOOTER -->
+    <!-- Footer -->
     <footer>
-
         <p>
-            &copy; 2026 My Portfolio.
-            All rights reserved.
+            &copy; 2026 My Portfolio. All rights reserved.
         </p>
-
     </footer>
 
 </body>
