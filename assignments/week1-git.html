@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+ <meta charset="UTF-8">
+ <meta name="viewport" content="width=device-width, initial-scale=1.0">
+ <title>Task 1: Git and GitHub | My Portfolio</title>
+ <link rel="stylesheet" href="../style.css">
+ <link rel="stylesheet" href="../report.css">
+</head>
+<body>
+
+<header>
+ <nav class="navbar">
+  <h2 class="logo">My Portfolio</h2>
+  <ul>
+   <li><a href="../index.html">Home</a></li>
+   <li><a href="../about.html">About</a></li>
+   <li><a href="week01-git.html">Git and GitHub</a></li>
+   <li><a href="week01-editor.html">Code Editor</a></li>
+   <li><a href="week02-website.html">Building This Website</a></li>
+   <li><a href="../public-speaking.html">Public Speaking</a></li>
+  </ul>
+ </nav>
+</header>
+
+<main class="doc-main">
+ <section class="doc-intro"><h1>Task 1: Git and GitHub</h1><p>How I installed Git, configured SSH authentication and created my portfolio repository.</p></section>
+
+<section class="doc-section">
+<h2>1. The Assignment</h2>
+<p>The task was to set up Git and GitHub for version control, create and connect a repository, and use Git commands to manage changes to my portfolio project.</p>
+</section>
+<section class="doc-section">
+<h2>2. What I Did</h2>
+<h3>2.1 Installing Git</h3>
+<p>I downloaded the Git installer for Windows from the official Git website, opened the downloaded <code>.exe</code> file and followed the installation steps. After installation, I opened Git Bash to configure Git.</p>
+<figure><img src="../images/assignments/git/git-installer-setup.png" alt="Git installation setup window on Windows"><figcaption>Figure 1: Git installation setup.</figcaption></figure>
+<h3>2.2 Configuring my Git identity</h3>
+<p>I configured the username and email address that Git uses to identify my commits. I checked the saved settings afterward.</p>
+<pre><code>git config --global user.name "MUGISHA"
+git config --global user.email "mugishaclaudius6@gmail.com"
+
+git config --global user.name
+git config --global user.email</code></pre>
+<p>The email placeholder above represents the email address associated with my GitHub account; I have not displayed my personal email address in this public portfolio.</p>
+<h3>2.3 Creating and adding an SSH key</h3>
+<p>I generated an SSH key using the Ed25519 algorithm, started the SSH agent and added my private key to the agent.</p>
+<pre><code>ssh-keygen -t ed25519 -C "mugishaclaudius6@gmail.com"
+eval "$(ssh-agent -s)"
+ssh-add ~/.ssh/id_ed25519</code></pre>
+<p>I then opened GitHub settings, selected SSH and GPG keys, and added the contents of my public key file. I copied the public key to the clipboard with the following command:</p>
+<pre><code>clip &lt; ~/.ssh/id_ed25519.pub</code></pre>
+<div class="note"><strong>Security note:</strong> Only the public key (the file ending in <code>.pub</code>) should be added to GitHub. The private key must remain private and should never be uploaded or shared.</div>
+<div class="evidence-grid">
+<figure><img src="../images/assignments/git/github-ssh-settings.png" alt="GitHub SSH and GPG keys settings page"><figcaption>Figure 2: GitHub SSH key settings.</figcaption></figure>
+<figure><img src="../images/assignments/git/github-public-key.png" alt="Public SSH key entered in GitHub"><figcaption>Figure 3: Adding the public SSH key.</figcaption></figure>
+</div>
+<h3>2.4 Testing the SSH connection</h3>
+<p>I tested whether my computer could authenticate with GitHub over SSH.</p>
+<pre><code>ssh -T git@github.com</code></pre>
+<p>When GitHub asked whether I wanted to continue connecting, I confirmed the connection. GitHub then displayed a successful authentication message.</p>
+<figure><img src="../images/assignments/git/ssh-agent-terminal.png" alt="Git Bash terminal showing SSH agent and authentication commands"><figcaption>Figure 4: SSH setup in Git Bash.</figcaption></figure>
+<h3>2.5 Creating my GitHub repository</h3>
+<p>I created a new public repository named <code>jc-221.github.io</code> and added a README file. This repository would hold the source files for my personal portfolio website.</p>
+<figure><img src="../images/assignments/git/github-repository-creation.png" alt="GitHub new repository creation settings"><figcaption>Figure 5: Creating the portfolio repository.</figcaption></figure>
+<h3>2.6 Cloning the repository and creating the first file</h3>
+<p>I cloned the repository to my computer, entered the project folder, checked its contents and created the initial HTML file.</p>
+<pre><code>git clone git@github.com:JC-221/jc-221.github.io.git
+cd jc-221.github.io
+ls
+touch index.html
+git add index.html
+git commit -m "Add index.html to this repository"
+git push origin main</code></pre>
+<p>These commands downloaded the repository, created <code>index.html</code>, staged the file, saved it in a commit and pushed the commit to GitHub.</p>
+<figure><img src="../images/assignments/git/git-clone-commit.png" alt="Git Bash showing repository cloning and commit commands"><figcaption>Figure 6: Cloning the repository and committing index.html.</figcaption></figure>
+<h3>2.7 Viewing the commit history</h3>
+<p>I used the following command to view the commits made in the repository:</p>
+<pre><code>git log --oneline</code></pre>
+</section>
+<section class="doc-section">
+<h2>3. Problems and How I Solved Them</h2>
+<p>While adding the SSH key to GitHub, I initially received an invalid-key error because I had not copied the complete public key content into the key field. I researched the issue and used <code>clip &lt; ~/.ssh/id_ed25519.pub</code> in Git Bash to copy the complete public key. I then pasted it into GitHub and successfully added it.</p>
+<div class="evidence-grid">
+<figure><img src="../images/assignments/git/github-ssh-key-error.png" alt="GitHub showing an invalid SSH key message"><figcaption>Figure 7: The initial SSH key error.</figcaption></figure>
+<figure><img src="../images/assignments/git/git-command-correction.png" alt="Git Bash showing the public key copying command"><figcaption>Figure 8: Correcting the SSH key issue.</figcaption></figure>
+</div>
+</section>
+<section class="doc-section">
+<h2>4. What I Learned</h2>
+<p>I learned how to install and configure Git on Windows, create an SSH key, connect GitHub securely, create and clone a repository, stage and commit files, push changes and inspect commit history. I also learned that Git commands help track project changes and that private SSH keys must be kept secure.</p>
+</section>
+<section class="doc-section">
+<h2>5. Files and References</h2>
+<ul>
+<li>GitHub repository: <a href="https://github.com/JC-221/jc-221.github.io" target="_blank" rel="noopener">JC-221/jc-221.github.io</a></li>
+<li>Git for Windows: <a href="https://git-scm.com/install/windows" target="_blank" rel="noopener">Official Git installation page</a></li>
+<li>Git documentation: <a href="https://git-scm.com/doc" target="_blank" rel="noopener">Official Git documentation</a></li>
+<li>GitHub SSH documentation: <a href="https://docs.github.com/en/authentication/connecting-to-github-with-ssh" target="_blank" rel="noopener">Connecting to GitHub with SSH</a></li>
+</ul>
+</section>
+
+</main>
+<footer><p>&copy; 2026 My Portfolio. All rights reserved.</p></footer>
+</body>
+</html>
