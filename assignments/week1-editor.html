@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+ <meta charset="UTF-8">
+ <meta name="viewport" content="width=device-width, initial-scale=1.0">
+ <title>Task 2: Code Editor Setup | My Portfolio</title>
+ <link rel="stylesheet" href="../style.css">
+ <link rel="stylesheet" href="../report.css">
+</head>
+<body>
+
+<header>
+ <nav class="navbar">
+  <h2 class="logo">My Portfolio</h2>
+  <ul>
+   <li><a href="../index.html">Home</a></li>
+   <li><a href="../about.html">About</a></li>
+   <li><a href="week1-git.html">Git and GitHub</a></li>
+   <li><a href="week1-editor.html">Code Editor</a></li>
+   <li><a href="week2-website.html">Building This Website</a></li>
+   <li><a href="../public-speaking.html">Public Speaking</a></li>
+  </ul>
+ </nav>
+</header>
+
+<main class="doc-main">
+ <section class="doc-intro"><h1>Task 2: Code Editor Setup</h1><p>How I installed and configured Visual Studio Code for my portfolio project.</p></section>
+
+<section class="doc-section">
+<h2>1. The Assignment</h2>
+<p>The task was to install a code editor, open my GitHub repository in it, use its integrated terminal for Git commands, install a live-preview extension and make at least one commit using the editor's Source Control panel.</p>
+</section>
+<section class="doc-section">
+<h2>2. What I Did</h2>
+<h3>2.1 Choosing Visual Studio Code</h3>
+<p>I chose Visual Studio Code (VS Code) because it provides a user-friendly development environment, supports HTML, CSS and JavaScript, and includes an integrated terminal and Git Source Control.</p>
+<h3>2.2 Installing and opening the project</h3>
+<p>I downloaded and installed Visual Studio Code on my Windows 10 computer. I then opened my local <code>jc-221.github.io</code> repository folder in VS Code so that I could edit the website files directly.</p>
+<figure><img src="../images/assignments/editor/vscode-workspace.png" alt="Visual Studio Code open on the portfolio project"><figcaption>Figure 1: Visual Studio Code workspace.</figcaption></figure>
+<h3>2.3 Installing Live Server</h3>
+<p>I opened the Extensions view in VS Code, searched for <strong>Live Server</strong> and installed the extension by Ritwick Dey. Live Server allows me to preview my website in a browser and refresh the page when I save changes.</p>
+<div class="evidence-grid">
+<figure><img src="../images/assignments/editor/vscode-project-files.png" alt="VS Code showing the project files"><figcaption>Figure 2: Project files in VS Code.</figcaption></figure>
+<figure><img src="../images/assignments/editor/vscode-html-editor.png" alt="HTML code open in Visual Studio Code"><figcaption>Figure 3: Editing HTML in VS Code.</figcaption></figure>
+</div>
+<h3>2.4 Using the integrated terminal</h3>
+<p>I opened the integrated terminal by selecting <strong>Terminal → New Terminal</strong>. I used it to run Git commands and check the status of my repository.</p>
+<pre><code>git status</code></pre>
+<h3>2.5 Using Source Control</h3>
+<p>I used the Source Control panel in VS Code to view changed files, stage the changes and commit them with a commit message. This allowed me to perform version-control tasks from the editor rather than using only the terminal.</p>
+<div class="evidence-grid">
+<figure><img src="../images/assignments/editor/vscode-source-control.png" alt="VS Code Source Control panel"><figcaption>Figure 4: Source Control panel.</figcaption></figure>
+<figure><img src="../images/assignments/editor/vscode-stage-changes.png" alt="VS Code showing Source Control options"><figcaption>Figure 5: Staging and managing changes.</figcaption></figure>
+</div>
+</section>
+<section class="doc-section">
+<h2>3. Problems and How I Solved Them</h2>
+<p>At first, I needed to understand how to stage a changed file before committing it. I learned that the plus (+) icon beside a file in the Changes list stages that file. After staging, the file moves to the Staged Changes section. I could then enter a commit message and select Commit.</p>
+<p>I also learned to check the terminal output and repository status to confirm whether there were files waiting to be committed.</p>
+<figure><img src="../images/assignments/editor/vscode-stage-changes.png" alt="VS Code Source Control interface used to stage file changes"><figcaption>Figure 6: Source Control interface used for staging changes.</figcaption></figure>
+</section>
+<section class="doc-section">
+<h2>4. What I Learned</h2>
+<p>I learned how to use Visual Studio Code as a code editor, install an extension, preview a website with Live Server, use the integrated terminal and manage Git changes through Source Control. I also understood the difference between a changed file and a staged file before making a commit.</p>
+</section>
+<section class="doc-section">
+<h2>5. Files and References</h2>
+<ul>
+<li>Project repository: <a href="https://github.com/JC-221/jc-221.github.io" target="_blank" rel="noopener">JC-221/jc-221.github.io</a></li>
+<li>Visual Studio Code: <a href="https://code.visualstudio.com/" target="_blank" rel="noopener">Official VS Code website</a></li>
+<li>VS Code documentation: <a href="https://code.visualstudio.com/docs" target="_blank" rel="noopener">Official documentation</a></li>
+<li>Live Server extension: <a href="https://marketplace.visualstudio.com/items?itemName=ritwickdey.LiveServer" target="_blank" rel="noopener">Live Server by Ritwick Dey</a></li>
+</ul>
+</section>
+
+</main>
+<footer><p>&copy; 2026 My Portfolio. All rights reserved.</p></footer>
+</body>
+</html>
