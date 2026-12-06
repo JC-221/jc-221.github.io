@@ -77,13 +77,16 @@ git push origin main</code></pre>
 <h3>2.7 Viewing the commit history</h3>
 <p>I used the following command to view the commits made in the repository:</p>
 <pre><code>git log --oneline</code></pre>
+
+<figure><img src="../images/assignments/git/one-line.png" alt="Git Bash showing all commits done "><figcaption>Figure 7: command to show all commits done</figcaption></figure>
+
 </section>
 <section class="doc-section">
 <h2>3. Problems and How I Solved Them</h2>
 <p>While adding the SSH key to GitHub, I initially received an invalid-key error because I had not copied the complete public key content into the key field. I researched the issue and used <code>clip &lt; ~/.ssh/id_ed25519.pub</code> in Git Bash to copy the complete public key. I then pasted it into GitHub and successfully added it.</p>
 <div class="evidence-grid">
-<figure><img src="../images/assignments/git/github-ssh-key-error.png" alt="GitHub showing an invalid SSH key message"><figcaption>Figure 7: The initial SSH key error.</figcaption></figure>
-<figure><img src="../images/assignments/git/git-command-correction.png" alt="Git Bash showing the public key copying command"><figcaption>Figure 8: Correcting the SSH key issue.</figcaption></figure>
+<figure><img src="../images/assignments/git/github-ssh-key-error.png" alt="GitHub showing an invalid SSH key message"><figcaption>Figure 8: The initial SSH key error.</figcaption></figure>
+<figure><img src="../images/assignments/git/git-command-correction.png" alt="Git Bash showing the public key copying command"><figcaption>Figure 9: Correcting the SSH key issue.</figcaption></figure>
 </div>
 </section>
 <section class="doc-section">
