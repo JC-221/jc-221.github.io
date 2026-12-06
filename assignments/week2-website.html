@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+ <meta charset="UTF-8">
+ <meta name="viewport" content="width=device-width, initial-scale=1.0">
+ <title>Task 3: My Portfolio Website | My Portfolio</title>
+ <link rel="stylesheet" href="../style.css">
+ <link rel="stylesheet" href="../report.css">
+</head>
+<body>
+
+<header>
+ <nav class="navbar">
+  <h2 class="logo">My Portfolio</h2>
+  <ul>
+   <li><a href="../index.html">Home</a></li>
+   <li><a href="../about.html">About</a></li>
+   <li><a href="week1-git.html">Git and GitHub</a></li>
+   <li><a href="week1-editor.html">Code Editor</a></li>
+   <li><a href="week2-website.html">Building This Website</a></li>
+   <li><a href="../public-speaking.html">Public Speaking</a></li>
+  </ul>
+ </nav>
+</header>
+
+<main class="doc-main">
+ <section class="doc-intro"><h1>Task 3: My Portfolio Website</h1><p>How I organised, developed and published my personal portfolio website.</p></section>
+
+<section class="doc-section">
+<h2>1. The Assignment</h2>
+<p>The task was to build a personal portfolio website using hand-written HTML and CSS, create the required pages, connect them with a navigation menu and publish the website using GitHub Pages.</p>
+</section>
+<section class="doc-section">
+<h2>2. What I Did</h2>
+<h3>2.1 Choosing the development method</h3>
+<p>I chose hand-written HTML and CSS because I use them in my studies and want to understand how websites are structured and designed. This approach gives me control over the website, allows me to update it when needed and helps me develop practical skills that support my Computer Engineering studies.</p>
+<h3>2.2 Organising the website</h3>
+<p>I organised my project in a main folder named <code>jc-221.github.io</code>. It contains the main HTML pages, a shared CSS file, an assignments folder and an images folder.</p>
+<pre><code>jc-221.github.io/
+├── index.html
+├── about.html
+├── public-speaking.html
+├── style.css
+|── report.css
+├── assignments/
+│   ├── week1-git.html
+│   ├── week1-editor.html
+│   └── week2-website.html
+└── images/
+    ├── assignments/
+    └── public-speaking/</code></pre>
+<p>The homepage is <code>index.html</code>. The About page contains personal and educational information, while <code>public-speaking.html</code> is used to document my Toastmasters participation. The assignments folder contains a separate documentation page for each task. The <code>style.css</code> file provides a consistent design, and the images folder stores photographs and screenshots.</p>
+<figure><img src="../images/assignments/website/project-folder-structure.png" alt="Windows folder view showing the portfolio project structure"><figcaption>Figure 1: opening project folder in Visual Studio code.</figcaption></figure>
+<h3>2.3 Writing the first page</h3>
+<p>I opened my existing GitHub repository in Visual Studio Code and created the homepage, <code>index.html</code>. I wrote the basic HTML structure and added my name, profile photograph, introduction paragraph, navigation menu and links to the other portfolio sections.</p>
+<p>I then used <code>style.css</code> to style the navigation menu, colours, text, spacing, profile photograph and content cards. I used the Live Server extension to preview the page in my browser while developing it.</p>
+<div class="evidence-grid">
+<figure><img src="../images/assignments/website/homepage-published.png" alt="Portfolio homepage displayed in a browser"><figcaption>Figure 2: Initial portfolio homepage preview using live Server.</figcaption></figure>
+<figure><img src="../images/assignments/website/homepage-preview.png" alt="Portfolio homepage displayed in a web browser after publishing"><figcaption>Figure 3: Published portfolio homepage on github.</figcaption></figure>
+</div>
+<h3>2.4 Publishing the website</h3>
+<p>I used GitHub Pages to publish my portfolio from my GitHub repository. In the repository settings, I opened the Pages section and selected deployment from a branch. I selected the <code>main</code> branch and the <code>/(root)</code> folder.</p>
+<p>After deployment, I visited my published website and confirmed that the homepage was publicly accessible.</p>
+<p class="doc-links"><strong>Live website:</strong> <a href="https://jc-221.github.io/" target="_blank" rel="noopener">https://jc-221.github.io/</a></p>
+</section>
+<section class="doc-section">
+<h2>3. Problems and How I Solved Them</h2>
+<p>While developing the website, I had to organise the HTML files and folders carefully and make sure that navigation links pointed to the correct locations. I followed the folder structure in the assignment and used relative paths for links between files in the main folder and the assignments subfolder.</p>
+<p>I also used Live Server to preview the website and check the appearance of the page after saving changes. I will continue testing the links as I complete the remaining pages.</p>
+</section>
+<section class="doc-section">
+<h2>4. What I Learned</h2>
+<p>I learned how HTML and CSS work together to create a website, how to organise website files, how to connect pages using hyperlinks and how to apply a shared stylesheet. I also gained practical experience using VS Code, Live Server, GitHub and GitHub Pages.</p>
+</section>
+<section class="doc-section">
+<h2>5. What I Would Improve Next</h2>
+<p>I would complete all the required pages and check that every navigation link works correctly. I would improve the visual design and responsiveness so the website works well on different screen sizes. I would also add relevant photographs and screenshots as evidence, keep images below the assignment's 300 KB limit, and continue testing and updating the website as I gain more web development experience.</p>
+</section>
+<section class="doc-section">
+<h2>6. Files and References</h2>
+<ul>
+<li><code>index.html</code> – Homepage</li>
+<li><code>about.html</code> – About page</li>
+<li><code>public-speaking.html</code> – Toastmasters documentation</li>
+<li><code>style.css</code> – Shared website styling</li>
+<li><code>assignments/</code> – Task documentation pages</li>
+<li><code>images/</code> – Photographs and screenshots</li>
+<li>GitHub Pages documentation: <a href="https://docs.github.com/en/pages" target="_blank" rel="noopener">GitHub Pages</a></li>
+<li>HTML reference: <a href="https://developer.mozilla.org/en-US/docs/Web/HTML" target="_blank" rel="noopener">MDN HTML</a></li>
+<li>CSS reference: <a href="https://developer.mozilla.org/en-US/docs/Web/CSS" target="_blank" rel="noopener">MDN CSS</a></li>
+</ul>
+</section>
+
+</main>
+<footer><p>&copy; 2026 My Portfolio. All rights reserved.</p></footer>
+</body>
+</html>
