@@ -38,14 +38,14 @@
 <h3>2.2 Configuring my Git identity</h3>
 <p>I configured the username and email address that Git uses to identify my commits. I checked the saved settings afterward.</p>
 <pre><code>git config --global user.name "MUGISHA"
-git config --global user.email "mugishaclaudius6@gmail.com"
+git config --global user.email "email@gmail.com"
 
 git config --global user.name
 git config --global user.email</code></pre>
 <p>The email placeholder above represents the email address associated with my GitHub account; I have not displayed my personal email address in this public portfolio.</p>
 <h3>2.3 Creating and adding an SSH key</h3>
 <p>I generated an SSH key using the Ed25519 algorithm, started the SSH agent and added my private key to the agent.</p>
-<pre><code>ssh-keygen -t ed25519 -C "mugishaclaudius6@gmail.com"
+<pre><code>ssh-keygen -t ed25519 -C "email@gmail.com"
 eval "$(ssh-agent -s)"
 ssh-add ~/.ssh/id_ed25519</code></pre>
 <p>I then opened GitHub settings, selected SSH and GPG keys, and added the contents of my public key file. I copied the public key to the clipboard with the following command:</p>
