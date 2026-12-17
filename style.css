@@ -582,3 +582,24 @@ footer {
 .social-links a:hover {
     background-color: #24558a;
 }
+
+/* Brand colours for the contact icons */
+.social-links a[aria-label="Instagram"] {
+    background: linear-gradient(45deg, #f09433, #e6683c, #dc2743, #cc2366, #bc1888);
+}
+
+.social-links a[aria-label="LinkedIn"] { background: #0a66c2; }
+.social-links a[aria-label="X"]        { background: #000000; }
+.social-links a[aria-label="GitHub"]   { background: #181717; }
+.social-links a[aria-label="Email"]    { background: #ea4335; }
+.social-links a[aria-label="Phone"]    { background: #34a853; }
+.social-links a[aria-label="WhatsApp"] { background: #25d366; }
+
+/* Slight lift when the mouse is over an icon */
+.social-links a {
+    transition: transform 0.2s;
+}
+
+.social-links a:hover {
+    transform: translateY(-3px);
+}
